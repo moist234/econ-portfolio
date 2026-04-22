@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #FFFDF9;
+    --bg-card: #F5F2ED;
+    --bg-card-hover: #EDE9E1;
+    --border: #E0DAD0;
+    --text-primary: #1A1714;
+    --text-secondary: #6B6356;
+    --accent: #C47A0A;
+    --accent-green: #0A8F5F;
+  }
+
+  .dark {
+    --bg: #0f0f0f;
+    --bg-card: #2A2A2A;
+    --bg-card-hover: #333333;
+    --border: #3D3D3D;
+    --text-primary: #F0EDE8;
+    --text-secondary: #9A938A;
+    --accent: #F5A623;
+    --accent-green: #34D399;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    transition: background-color 0.2s, color 0.2s;
+  }
+}
+
+@layer utilities {
+  .card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    transition: background-color 0.15s, box-shadow 0.15s;
+  }
+  .card:hover {
+    background-color: var(--bg-card-hover);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+  .text-primary {
+    color: var(--text-primary);
+  }
+  .text-secondary {
+    color: var(--text-secondary);
+  }
+  .border-subtle {
+    border-color: var(--border);
+  }
+}
